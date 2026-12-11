@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 48" fill="none" role="img" aria-label="VELORA — Shopping, Refined.">
+  <path d="M6.5 9H14.2L27.84 33.2L24 40L6.5 9Z" fill="#171717" />
+  <path d="M33.8 9H41.5L29.59 30.1L25.74 23.28L33.8 9Z" fill="#171717" />
+  <path d="M24 8.6L27.8 15.3L24 22L20.2 15.3L24 8.6Z" fill="#7254D8" />
+  <text
+    x="56"
+    y="31"
+    fill="#171717"
+    font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif"
+    font-size="22"
+    font-weight="600"
+    letter-spacing="6"
+  >VELORA</text>
+</svg>
